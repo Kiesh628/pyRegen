@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyregen"
+version = "0.1.0"
+authors = [
+  { name="Kishorekumar S", email="kishoresathishkumar@gmail.com"},
+]
+description = "A Python port of the NIST REGEN3.3 cryogenic regenerator model."
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.20.0",
+    "scipy>=1.7.0",
+    "CoolProp>=6.4.1"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/Kiesh628/pyRegen"
